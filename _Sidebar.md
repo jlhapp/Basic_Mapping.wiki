@@ -9,14 +9,13 @@
   8.  [Shiny][41] - brief introduction to a Shiny application with a Leaflet map.
   9.  [Data sources used][45] - links to the raw data sources that are used in this repository.
 
-[40]: https://github.com/dukevis/learnr/tree/master/Mapping#csv-files
-[41]: https://github.com/dukevis/learnr/tree/master/Mapping#shiny
+[40]: https://github.com/jlhapp/Basic_Mapping/wiki/CSV-Files
+[41]: https://github.com/jlhapp/Basic_Mapping/wiki/Shiny
 [42]: https://github.com/jlhapp/Basic_Mapping/wiki/Basic-Mapping
-[43]: https://github.com/dukevis/learnr/tree/master/Mapping#rasters
-[44]: https://github.com/dukevis/learnr/tree/master/Mapping#mapping-in-leaflet
-[45]: https://github.com/dukevis/learnr/tree/master/Mapping#data-sources-used
-[46]: https://github.com/dukevis/learnr/tree/master/Mapping#geojson-files
-[47]: https://github.com/dukevis/learnr/tree/master/Mapping#basemaps
-[48]: https://github.com/dukevis/learnr/tree/master/Mapping#projections-in-r
-[49]: https://github.com/dukevis/learnr/tree/master/Mapping#table-of-contents
+[43]: https://github.com/jlhapp/Basic_Mapping/wiki/Rasters
+[44]: https://github.com/jlhapp/Basic_Mapping/wiki/Mapping-in-Leaflet
+[45]: https://github.com/jlhapp/Basic_Mapping/wiki/Data-Sources-used
+[46]: https://github.com/jlhapp/Basic_Mapping/wiki/GeoJSON-File
+[47]: https://github.com/jlhapp/Basic_Mapping/wiki/Basemaps
+[48]: https://github.com/jlhapp/Basic_Mapping/wiki/Projections-in-R
   
