@@ -1,19 +1,22 @@
 #Table of Contents:
-1. [Basic Mapping][42]
- + learn what a shapefile is 
- + how to import a shapefile 
+### 1. [Basic Mapping][42]
+ * learn what a shapefile is 
+ * how to import a shapefile 
  * view a map, clip a shapefile 
  * merge two shapefiles together
  * perform joins(both spatial and attribute).
-2. [CSV Files][40] 
-    - import a csv with xy coordinates  
-    - view in leaflet or in a plot.
-3. [Rasters][43]
+
+### 2. [CSV Files][40] 
+  *  import a csv with xy coordinates  
+  *  view in leaflet or in a plot.
+
+### 3. [Rasters][43]
  * learn what a raster is
  * import a raster
  * define a color palette for the raster
  * view in leaflet.
-4. [Mapping in Leaflet][44]
+
+### 4. [Mapping in Leaflet][44]
  * add various mapping file types to a leaflet.
 5. [GeoJSON files][46]
  * learn the benefits of using GeoJSON files
