@@ -9,7 +9,6 @@
 [48]: https://github.com/dukevis/learnr/tree/master/Mapping#projections-in-r
 [49]: https://github.com/dukevis/learnr/tree/master/Mapping#table-of-contents
   
-# Basic Mapping
 *WHAT ARE SHAPEFILES?*
 
 Shapefiles are spatial files with attribute information and they can be points, lines, or polygons.  For instance, if you have a United States polygon shapefile, each state will have information (i.e. name, abbreviation, FIPS code, etc.) within the attribute table.
