@@ -15,7 +15,6 @@
  * view a map, clip a shapefile 
  * merge two shapefiles together
  * perform joins(both spatial and attribute).
-
 2. [CSV Files][40] 
  * import a csv with xy coordinates  
  * view in leaflet or in a plot.
