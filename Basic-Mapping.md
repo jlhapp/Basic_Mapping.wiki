@@ -79,4 +79,4 @@ Import the rgdal library and both shapefiles.  Use the over() function to return
 [20]: https://github.com/jlhapp/Basic_Mapping/blob/master/csv.R
 [21]: https://github.com/jlhapp/Basic_Mapping/blob/master/csv2leaflet.R
 [22]: https://duke.box.com/v/LearnR
-
+[23]: https://github.com/jlhapp/Basic_Mapping/blob/master/Merge
