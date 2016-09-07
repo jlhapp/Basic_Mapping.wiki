@@ -6,14 +6,14 @@ To convert a shapefile to a GeoJSON file in R, first load tmap and geojsonio lib
    2. Plot "shp" object using qtm expression.  qtm is the tmap's version of plotting a map. For example:   qtm(shp)
    3. Use the geojson_write() function with the following code in the function (*current file extension*,  file = "*file path*").  For example geojson_write(shp, file = "D:/tmp/shp.geojson")
 
-To import GeoJSON files in leaflet use the readLines() function.  **Code for GeoJSON conversion is available in ["Shapefile2GeoJSON.R"][17] script and the GeoJSON example in leaflet is available in the ["GeoJSON.R"][24] script.
+To import GeoJSON files in leaflet use the readLines() function.  **Code for GeoJSON conversion is available in ["Shapefile2GeoJSON.R"][17] script and the GeoJSON example in leaflet is available in the ["GeoJSON.R"][23] script.
 
 
 
 
 
 
-
+[23]: https://github.com/jlhapp/Basic_Mapping/blob/master/GeoJSON.R
 
 
 [1]: http://www.srh.noaa.gov/srh/ssd/mapping/
