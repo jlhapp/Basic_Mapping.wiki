@@ -1,13 +1,13 @@
 #Table of Contents:
 1. [Basic Mapping][42]
- * learn what a shapefile is 
- * how to import a shapefile, 
+ + learn what a shapefile is 
+ + how to import a shapefile 
  * view a map, clip a shapefile 
  * merge two shapefiles together
  * perform joins(both spatial and attribute).
 2. [CSV Files][40] 
- * import a csv with xy coordinates  
- * view in leaflet or in a plot.
+    - import a csv with xy coordinates  
+    - view in leaflet or in a plot.
 3. [Rasters][43]
  * learn what a raster is
  * import a raster
