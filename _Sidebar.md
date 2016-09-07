@@ -18,17 +18,22 @@
 
 ### 4. [Mapping in Leaflet][44]
  * add various mapping file types to a leaflet.
-5. [GeoJSON files][46]
+
+### 5. [GeoJSON files][46]
  * learn the benefits of using GeoJSON files
  * how to add them to leaflet.
-6. [Basemaps][47]
+
+### 6. [Basemaps][47]
  * add basemaps from Leaflet's github webpage.
-7. [Projections in R][48]
+
+### 7. [Projections in R][48]
  * learn the terminology of projections in R 
  * set the projections.
-8. [Shiny][41]
+
+### 8. [Shiny][41]
  * brief introduction to a Shiny application with a Leaflet map.
-9. [Data sources used][45]
+
+### 9. [Data sources used][45]
  * links to the raw data sources that are used in this repository.
 
 
