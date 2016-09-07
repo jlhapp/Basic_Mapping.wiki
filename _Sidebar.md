@@ -11,7 +11,7 @@
 
 [40]: https://github.com/dukevis/learnr/tree/master/Mapping#csv-files
 [41]: https://github.com/dukevis/learnr/tree/master/Mapping#shiny
-[42]: https://github.com/dukevis/learnr/tree/master/Mapping#basic-mapping
+[42]: https://github.com/jlhapp/Basic_Mapping/wiki/Basic-Mapping
 [43]: https://github.com/dukevis/learnr/tree/master/Mapping#rasters
 [44]: https://github.com/dukevis/learnr/tree/master/Mapping#mapping-in-leaflet
 [45]: https://github.com/dukevis/learnr/tree/master/Mapping#data-sources-used
