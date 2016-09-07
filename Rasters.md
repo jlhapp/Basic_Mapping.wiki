@@ -34,6 +34,7 @@ leaflet() %>% addTiles() %>%  addRasterImage(climate, colors = pal, opacity = 0.
     addLegend(pal = pal, values = values(climate), title = "Annual Rain")
 
 *You will get a result that looks like this.  Code is available in the ["Leaflet.R"][14] script under "RASTER LEAFLET" section. 
+
 ![raster_leaflet](https://cloud.githubusercontent.com/assets/20543318/17521927/2b5cd548-5e23-11e6-9561-62258babb455.jpeg)
 
 
